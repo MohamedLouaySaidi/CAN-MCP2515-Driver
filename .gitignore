@@ -1,0 +1,14 @@
+# Keil/MDK build outputs
+Listings/
+Objects/
+
+# Keil project user settings
+*.uvoptx
+*.uvguix.*
+
+# Debug/session artifacts
+*.scvd
+DebugConfig/
+
+# Dependency files
+*.d
